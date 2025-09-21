@@ -5,7 +5,7 @@ Ich nutze ab dem RaspberryPi Model 3 Revision B+ einen USB Stick zum Booten
 Diese Anleitung funktioniert auch mit einer SDCard.  
   
 [Raspberry Pi Imager](https://www.raspberrypi.com/software/)  
-Model nichts / Betriebssystem -> ( other ) -> Raspberry Pi OS Lite 32-bit oderm 64-bit  
+Model nichts auswählen / Betriebssystem -> ( other ) -> Raspberry Pi OS Lite 32-bit oder 64-bit  
   
 bcm2708.vc_i2c_override=1  
 Kernel darf GPU-reserviertes I²C direkt benutzen  

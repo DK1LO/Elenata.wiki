@@ -1,7 +1,7 @@
 # Alle Elenatas bis XII und Elenata2025WM haben diesen IC.
 
-Ich nutze ab dem RaspberryPi Model 3 Revision B+ einen USB Stick zum Booten
-**[Intenso Slim Line, 8 GB USB-Stick, USB 3.2 Gen 1x1, schwarz]**
+Ich nutze ab dem RaspberryPi Model 3 Revision B+ einen USB Stick zum Booten  
+**[Intenso Slim Line, 8 GB USB-Stick, USB 3.2 Gen 1x1, schwarz]**  
 Diese Anleitung funktioniert auch mit einer SDCard.  
   
 [Raspberry Pi Imager](https://www.raspberrypi.com/software/)  

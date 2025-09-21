@@ -1,7 +1,7 @@
-Alle Elenatas bis XII und Elenata2025WM haben diesen IC.
+# Alle Elenatas bis XII und Elenata2025WM haben diesen IC.
 
 Ich nutze ab dem RaspberryPi Model 3 Revision B+ einen USB Stick zum Booten
-[Intenso Slim Line, 8 GB USB-Stick, USB 3.2 Gen 1x1, schwarz]
+**[Intenso Slim Line, 8 GB USB-Stick, USB 3.2 Gen 1x1, schwarz]**
 Diese Anleitung funktioniert auch mit einer SDCard.
 
 Raspberry Pi Imager
@@ -9,8 +9,8 @@ Model nichts / Betriebssystem -> ( other ) -> Raspberry Pi OS Lite 32-bit oderm 
 
 bcm2708.vc_i2c_override=1 
 Kernel darf GPU-reserviertes I²C direkt benutzen
-·  Nur nötig, wenn du ein Board hast, das direkt I²C für Audio oder HATs braucht.
-·  Keine Auswirkungen auf normale Pi-Hardware, solange kein Konflikt besteht.
+1. Nur nötig, wenn du ein Board hast, das direkt I²C für Audio oder HATs braucht.
+1. Keine Auswirkungen auf normale Pi-Hardware, solange kein Konflikt besteht.
   
 sudo su
 
